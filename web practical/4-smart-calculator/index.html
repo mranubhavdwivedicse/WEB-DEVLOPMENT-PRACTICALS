@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- Document Head: Metadata, Title, and External Stylesheet -->
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+      name="description"
+      content="Smart Calculator built with HTML5, CSS3, and Vanilla JavaScript."
+    >
+    <title>Smart Calculator</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <main class="page-wrapper">
+      <!-- ==================== CALCULATOR CARD ==================== -->
+      <section class="calculator-card" aria-labelledby="calc-heading">
+        <!-- Header with small title -->
+        <header class="calc-header">
+          <div class="calc-badge" aria-hidden="true">+-×÷</div>
+          <h1 id="calc-heading">Smart Calculator</h1>
+          <p class="calc-subtitle">Enter two numbers and choose an operation</p>
+        </header>
+
+        <!-- Result & Operation Display -->
+        <div class="display-box" id="display-box" aria-live="polite">
+          <p class="operation-text" id="operation-display">Ready to calculate</p>
+          <p class="result-text" id="result-display">0</p>
+        </div>
+
+        <!-- Input Section -->
+        <div class="input-group">
+          <div class="field">
+            <label for="first-number">First Number</label>
+            <input
+              type="number"
+              id="first-number"
+              step="any"
+              placeholder="e.g., 12.5"
+              autocomplete="off"
+            >
+          </div>
+
+          <div class="field">
+            <label for="second-number">Second Number</label>
+            <input
+              type="number"
+              id="second-number"
+              step="any"
+              placeholder="e.g., 4"
+              autocomplete="off"
+            >
+          </div>
+        </div>
+
+        <!-- Operation Buttons Grid -->
+        <div class="buttons-grid" role="group" aria-label="Mathematical operations">
+          <button type="button" class="op-btn" id="btn-add" aria-label="Addition">
+            <span class="op-symbol">+</span>
+            <span class="op-label">Add</span>
+          </button>
+
+          <button type="button" class="op-btn" id="btn-subtract" aria-label="Subtraction">
+            <span class="op-symbol">&minus;</span>
+            <span class="op-label">Subtract</span>
+          </button>
+
+          <button type="button" class="op-btn" id="btn-multiply" aria-label="Multiplication">
+            <span class="op-symbol">&times;</span>
+            <span class="op-label">Multiply</span>
+          </button>
+
+          <button type="button" class="op-btn" id="btn-divide" aria-label="Division">
+            <span class="op-symbol">&divide;</span>
+            <span class="op-label">Divide</span>
+          </button>
+        </div>
+
+        <!-- Clear Button -->
+        <button type="button" class="clear-btn" id="btn-clear">
+          Clear
+        </button>
+      </section>
+    </main>
+
+    <!-- Linking Vanilla JavaScript file -->
+    <script src="script.js"></script>
+  </body>
+</html>

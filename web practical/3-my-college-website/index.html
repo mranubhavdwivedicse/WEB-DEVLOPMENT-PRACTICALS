@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- Document Head: Metadata, Page Title, and External CSS Link -->
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+      name="description"
+      content="Official homepage of Rungta International Skills University featuring engineering programs, modern laboratories, experienced faculty, and campus highlights."
+    >
+    <title>My College Website | Rungta International Skills University</title>
+    <!-- Linking the external CSS3 stylesheet -->
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <!-- ======================== NAVIGATION BAR ======================== -->
+    <!-- Sticky header using Flexbox to align logo on the left and links on the right -->
+    <header class="site-header" id="home">
+      <div class="container navbar">
+        <!-- Official College Logo & Brand Name -->
+        <a href="#home" class="brand" aria-label="Rungta International Skills University Home">
+          <span class="brand-logo">
+            <img
+              src="logo.png"
+              alt="Rungta International Skills University logo"
+              width="40"
+              height="40"
+            >
+          </span>
+          <span class="brand-text">
+            <strong>Rungta International</strong>
+            <small>Skills University</small>
+          </span>
+        </a>
+
+        <!-- Primary Navigation Links -->
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#courses">Courses</a>
+          <a href="#facilities">Facilities</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ========================= MAIN CONTENT ========================= -->
+    <main>
+      <!-- ========================= HERO SECTION ========================= -->
+      <!-- Two-column CSS Grid: headline + CTA on the left, campus image on the right -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="hero-badge">Admissions Open &bull; Academic Year 2026&ndash;27</span>
+            <h1>Shaping Future Engineers &amp; Innovators</h1>
+            <p class="hero-subtitle">
+              Discover a skill-driven university experience at Rungta International
+              Skills University, where strong academic foundations meet hands-on
+              technology, modern laboratories, and collaborative learning.
+            </p>
+            <div class="hero-actions">
+              <a href="#courses" class="btn btn-primary">Explore Courses</a>
+              <a href="#about" class="btn btn-outline">Learn More</a>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <figure class="campus-frame">
+              <img
+                src="campus.jpg"
+                alt="Aerial view of Rungta Educational Campus, Bhilai, Chhattisgarh"
+              >
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================= WELCOME SECTION ======================= -->
+      <!-- Short professional introduction about the institution -->
+      <section class="section welcome-section" id="about">
+        <div class="container welcome-container">
+          <p class="section-eyebrow">About Our Institution</p>
+          <h2>Welcome to Our College</h2>
+          <p class="welcome-lead">
+            Rungta International Skills University is committed to delivering
+            quality higher education focused on practical engineering skills,
+            critical thinking, and ethical leadership.
+          </p>
+          <p class="welcome-text">
+            Our programs combine classroom theory with real-world lab projects,
+            guided mentorship from experienced faculty, and a supportive campus
+            environment that prepares students to thrive in modern technology
+            and engineering careers.
+          </p>
+        </div>
+      </section>
+
+      <!-- ======================= COURSES SECTION ======================= -->
+      <!-- Three-column CSS Grid displaying exactly three course cards -->
+      <section class="section courses-section" id="courses">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-eyebrow">Academic Programs</p>
+            <h2>Our Undergraduate Courses</h2>
+            <p class="section-subtitle">
+              Choose from career-focused engineering programs designed to build
+              strong technical fundamentals and problem-solving skills.
+            </p>
+          </div>
+
+          <div class="courses-grid">
+            <!-- Course Card 1: Computer Science Engineering -->
+            <article class="course-card">
+              <div class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <h3>Computer Science Engineering</h3>
+              <p>
+                Master programming fundamentals, data structures, web development,
+                databases, and artificial intelligence through hands-on projects.
+              </p>
+              <a href="#contact" class="card-link">Request Syllabus &rarr;</a>
+            </article>
+
+            <!-- Course Card 2: Information Technology -->
+            <article class="course-card">
+              <div class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <h3>Information Technology</h3>
+              <p>
+                Build expertise in software systems, networking, cloud platforms,
+                cybersecurity essentials, and scalable digital applications.
+              </p>
+              <a href="#contact" class="card-link">Request Syllabus &rarr;</a>
+            </article>
+
+            <!-- Course Card 3: Electronics Engineering -->
+            <article class="course-card">
+              <div class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <line x1="9" y1="1" x2="9" y2="4"></line>
+                  <line x1="15" y1="1" x2="15" y2="4"></line>
+                  <line x1="9" y1="20" x2="9" y2="23"></line>
+                  <line x1="15" y1="20" x2="15" y2="23"></line>
+                  <line x1="20" y1="9" x2="23" y2="9"></line>
+                  <line x1="20" y1="14" x2="23" y2="14"></line>
+                  <line x1="1" y1="9" x2="4" y2="9"></line>
+                  <line x1="1" y1="14" x2="4" y2="14"></line>
+                </svg>
+              </div>
+              <h3>Electronics Engineering</h3>
+              <p>
+                Explore digital circuits, embedded systems, microcontrollers,
+                communication technologies, and modern hardware design.
+              </p>
+              <a href="#contact" class="card-link">Request Syllabus &rarr;</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== COLLEGE HIGHLIGHTS ====================== -->
+      <!-- Three-column CSS Grid showcasing faculty, labs, and campus life -->
+      <section class="section highlights-section" id="facilities">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-eyebrow">Why Choose Us</p>
+            <h2>College Highlights</h2>
+            <p class="section-subtitle">
+              An environment built to encourage curiosity, hands-on practice, and
+              overall student growth.
+            </p>
+          </div>
+
+          <div class="highlights-grid">
+            <!-- Highlight 1: Experienced Faculty -->
+            <div class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <h3>Experienced Faculty</h3>
+              <p>
+                Dedicated professors and mentors guide students with clear
+                concepts, individual feedback, and industry-aligned teaching.
+              </p>
+            </div>
+
+            <!-- Highlight 2: Modern Laboratories -->
+            <div class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10 2v7.31"></path>
+                  <path d="M14 9.3V2"></path>
+                  <path d="M8.5 2h7"></path>
+                  <path d="M14 9.3a6.5 6.5 0 1 1-4 0"></path>
+                  <path d="M5.52 16h12.96"></path>
+                </svg>
+              </div>
+              <h3>Modern Laboratories</h3>
+              <p>
+                Well-equipped computing and electronics labs provide practical
+                exposure to contemporary tools, coding, and hardware testing.
+              </p>
+            </div>
+
+            <!-- Highlight 3: Campus Environment -->
+            <div class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="M9 12l2 2 4-4"></path>
+                </svg>
+              </div>
+              <h3>Campus Environment</h3>
+              <p>
+                A vibrant, safe, and inclusive campus with green spaces, sports
+                facilities, student clubs, and collaborative study zones.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ======================== FOOTER SECTION ======================== -->
+    <!-- Dark navy footer containing brand info, navigation, contact, and copyright -->
+    <footer class="site-footer" id="contact">
+      <div class="container footer-grid">
+        <!-- Column 1: College Name & Summary -->
+        <div class="footer-col">
+          <h3 class="footer-brand">Rungta International Skills University</h3>
+          <p class="footer-about">
+            Empowering students with practical engineering knowledge, innovation,
+            and lifelong learning skills for a rapidly evolving world.
+          </p>
+        </div>
+
+        <!-- Column 2: Quick Navigation Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#facilities">Facilities</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Contact Information -->
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <address class="footer-contact">
+            <p>
+              <strong>Address:</strong> Rungta Educational Campus, Kohka-Kurud Road,
+              Bhilai &ndash; 490024, Chhattisgarh, India
+            </p>
+            <p>
+              <strong>Email:</strong>
+              <a href="mailto:admissions@rungta.ac.in">admissions@rungta.ac.in</a>
+              <br>
+              <a href="mailto:online@rungta.ac.in">online@rungta.ac.in</a> /
+              <a href="mailto:info@rungta.ac.in">info@rungta.ac.in</a>
+            </p>
+            <p>
+              <strong>Phone:</strong>
+              <a href="tel:+919016224444">9016 22 4444</a> (Admissions)
+              <br>
+              <a href="tel:+919016225555">9016 22 5555</a> (Non-admission)
+            </p>
+          </address>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright Bar -->
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p>&copy; 2026 Rungta International Skills University. All rights reserved.</p>
+          <a href="#home" class="back-to-top">Back to top &uarr;</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

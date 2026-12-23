@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- Document Head: Contains metadata and the page title -->
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+      name="description"
+      content="Student Registration Portal built using pure semantic HTML5 forms and tables."
+    >
+    <title>Student Registration Portal</title>
+  </head>
+
+  <!-- Document Body: Contains all visible webpage content -->
+  <body>
+    <!-- ======================== PAGE HEADER ======================== -->
+    <!-- Displays the main title and a short welcome message -->
+    <header id="top">
+      <h1>Student Registration Portal</h1>
+      <p>
+        Welcome to the Student Registration Portal. Please complete the form
+        below with accurate details to register for your academic program.
+      </p>
+    </header>
+
+    <hr>
+
+    <!-- ======================== MAIN CONTENT ======================== -->
+    <main>
+      <!-- ================= REGISTRATION FORM SECTION ================= -->
+      <section id="registration-form">
+        <h2>New Student Registration</h2>
+        <p>Fields marked with <strong>*</strong> are required.</p>
+
+        <!-- method="get" allows testing form submission locally in any browser -->
+        <form action="#" method="get">
+          <!-- ---------- PERSONAL INFORMATION ---------- -->
+          <fieldset>
+            <legend>Personal Information</legend>
+
+            <p>
+              <label for="full-name">Full Name <strong>*</strong>:</label>
+              <br>
+              <input
+                type="text"
+                id="full-name"
+                name="fullName"
+                placeholder="Enter your full name"
+                autocomplete="name"
+                required
+              >
+            </p>
+
+            <p>
+              <label for="email">Email Address <strong>*</strong>:</label>
+              <br>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="example@email.com"
+                autocomplete="email"
+                required
+              >
+            </p>
+
+            <p>
+              <label for="phone">Phone Number <strong>*</strong>:</label>
+              <br>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="Enter 10-digit mobile number"
+                pattern="[0-9]{10}"
+                title="Please enter a valid 10-digit phone number"
+                autocomplete="tel"
+                required
+              >
+            </p>
+
+            <p>
+              <label for="dob">Date of Birth <strong>*</strong>:</label>
+              <br>
+              <input
+                type="date"
+                id="dob"
+                name="dob"
+                required
+              >
+            </p>
+          </fieldset>
+
+          <br>
+
+          <!-- ---------- GENDER SELECTION ---------- -->
+          <!-- All radio buttons share the same name attribute so only one can be selected -->
+          <fieldset>
+            <legend>Gender Selection <strong>*</strong></legend>
+
+            <p>
+              <input
+                type="radio"
+                id="gender-male"
+                name="gender"
+                value="male"
+                required
+              >
+              <label for="gender-male">Male</label>
+            </p>
+
+            <p>
+              <input
+                type="radio"
+                id="gender-female"
+                name="gender"
+                value="female"
+              >
+              <label for="gender-female">Female</label>
+            </p>
+
+            <p>
+              <input
+                type="radio"
+                id="gender-other"
+                name="gender"
+                value="other"
+              >
+              <label for="gender-other">Other</label>
+            </p>
+          </fieldset>
+
+          <br>
+
+          <!-- ---------- COURSE SELECTION ---------- -->
+          <fieldset>
+            <legend>Course Selection</legend>
+
+            <p>
+              <label for="course">Select Course <strong>*</strong>:</label>
+              <br>
+              <select id="course" name="course" required>
+                <option value="">-- Choose a Course --</option>
+                <option value="Computer Science Engineering">
+                  Computer Science Engineering
+                </option>
+                <option value="Information Technology">
+                  Information Technology
+                </option>
+                <option value="Electronics Engineering">
+                  Electronics Engineering
+                </option>
+                <option value="Mechanical Engineering">
+                  Mechanical Engineering
+                </option>
+                <option value="Civil Engineering">
+                  Civil Engineering
+                </option>
+              </select>
+            </p>
+          </fieldset>
+
+          <br>
+
+          <!-- ---------- FORM BUTTONS ---------- -->
+          <p>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+          </p>
+        </form>
+      </section>
+
+      <hr>
+
+      <!-- ================== STUDENT RECORDS TABLE ================== -->
+      <!-- Displays three sample student records using semantic table markup -->
+      <section id="student-records">
+        <h2>Student Records</h2>
+
+        <table>
+          <caption>Sample Registered Students</caption>
+
+          <!-- Table Header Row -->
+          <thead>
+            <tr>
+              <th scope="col">Student Name</th>
+              <th scope="col">Roll Number</th>
+              <th scope="col">Course</th>
+            </tr>
+          </thead>
+
+          <!-- Table Body with Exactly Three Sample Students -->
+          <tbody>
+            <tr>
+              <td>Anubhav Dwivedi</td>
+              <td>CSE2026001</td>
+              <td>Computer Science Engineering</td>
+            </tr>
+            <tr>
+              <td>Priya Sharma</td>
+              <td>IT2026014</td>
+              <td>Information Technology</td>
+            </tr>
+            <tr>
+              <td>Rohan Verma</td>
+              <td>ECE2026022</td>
+              <td>Electronics Engineering</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <hr>
+
+    <!-- ======================== FOOTER SECTION ======================== -->
+    <footer>
+      <p>
+        <small>&copy; <time datetime="2026">2026</time> Student Registration Portal. All rights reserved.</small>
+      </p>
+      <p>
+        <a href="#top">Back to top</a>
+      </p>
+    </footer>
+  </body>
+</html>
